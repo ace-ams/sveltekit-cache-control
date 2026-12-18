@@ -1,5 +1,5 @@
 {
-  "name": "@born05/sveltekit-cache-control",
+  "name": "@ace-ams/sveltekit-cache-control",
   "description": "A simple way to add control caching in your SvelteKit project.",
   "main": "index.js",
   "type": "module",
@@ -10,15 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/born05/sveltekit-cache-control.git"
+    "url": "git+https://github.com/ace-ams/sveltekit-cache-control.git",
+    "directory": "js"
   },
   "keywords": [],
   "author": "Born05",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/born05/sveltekit-cache-control/issues"
+    "url": "https://github.com/ace-ams/sveltekit-cache-control/issues"
   },
-  "homepage": "https://github.com/born05/sveltekit-cache-control",
+  "homepage": "https://github.com/ace-ams/sveltekit-cache-control#readme",
   "dependencies": {
     "ioredis": "^5.3.2"
   },
@@ -36,5 +37,5 @@
     "@sentry/sveltekit": ">=7.0.0",
     "@sveltejs/kit": ">=1.0.0"
   },
-  "version": "1.5.3"
+  "version": "1.6.0"
 }
